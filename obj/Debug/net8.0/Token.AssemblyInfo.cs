@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Token")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b44ac96887fb03c8b5f2ecc5e275d43a139ec117")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fb623a1057658ed5e4aefb3f13e8559a53aed34a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Token")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Token")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

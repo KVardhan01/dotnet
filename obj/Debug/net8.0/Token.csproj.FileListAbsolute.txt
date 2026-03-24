@@ -123,6 +123,7 @@ F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.AssemblyInfo.cs
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.csproj.CoreCompileInputs.cache
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.MvcApplicationPartsAssemblyInfo.cs
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.MvcApplicationPartsAssemblyInfo.cache
+F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.sourcelink.json
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\rjimswa.dswa.cache.json
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -139,4 +140,3 @@ F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\refint\Token.dll
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.pdb
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.genruntimeconfig.cache
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\ref\Token.dll
-F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.sourcelink.json

@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "F:\\Nichebit\\VisualStudio\\Token\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\businesslayer\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:businesslayer\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\businesslayer\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:businesslayer\\managerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Nichebit\\VisualStudio\\Token\\Models\\TokenContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\TokenContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -35,14 +43,6 @@
       "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:dto\\managerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Nichebit\\VisualStudio\\Token\\Models\\TokenContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\TokenContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|f:\\nichebit\\visualstudio\\token\\token.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
       "RelativeMoniker": "D:0:0:{643102CB-253F-063F-3C33-DE3D3C6BC4F8}|Token.csproj|solutionrelative:token.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     },
@@ -62,7 +62,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Bookmark",
@@ -70,7 +70,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Manager.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\Models\\Manager.cs",
               "RelativeDocumentMoniker": "Models\\Manager.cs",
@@ -83,7 +83,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Employee.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\Models\\Employee.cs",
               "RelativeDocumentMoniker": "Models\\Employee.cs",
@@ -96,13 +96,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 3,
               "Title": "TokenContext.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\Models\\TokenContext.cs",
               "RelativeDocumentMoniker": "Models\\TokenContext.cs",
               "ToolTip": "F:\\Nichebit\\VisualStudio\\Token\\Models\\TokenContext.cs",
               "RelativeToolTip": "Models\\TokenContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-22T06:30:59.572Z",
               "EditorCaption": ""
@@ -121,7 +121,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "UpdateEmployeeDTO.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\DTO\\UpdateEmployeeDTO.cs",
               "RelativeDocumentMoniker": "DTO\\UpdateEmployeeDTO.cs",
@@ -134,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 9,
               "Title": "ManagerDTO.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\DTO\\ManagerDTO.cs",
               "RelativeDocumentMoniker": "DTO\\ManagerDTO.cs",
@@ -159,7 +159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "EmployeeDTO.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\DTO\\EmployeeDTO.cs",
               "RelativeDocumentMoniker": "DTO\\EmployeeDTO.cs",
@@ -172,13 +172,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "ManagerService.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\businesslayer\\ManagerService.cs",
               "RelativeDocumentMoniker": "businesslayer\\ManagerService.cs",
               "ToolTip": "F:\\Nichebit\\VisualStudio\\Token\\businesslayer\\ManagerService.cs",
               "RelativeToolTip": "businesslayer\\ManagerService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T10:41:59.065Z",
               "EditorCaption": ""
@@ -191,27 +191,27 @@
               "RelativeDocumentMoniker": "Controllers\\TokenController.cs",
               "ToolTip": "F:\\Nichebit\\VisualStudio\\Token\\Controllers\\TokenController.cs",
               "RelativeToolTip": "Controllers\\TokenController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAjwBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T10:29:33.285Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "F:\\Nichebit\\VisualStudio\\Token\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADsAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-12T10:24:53.457Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
               "DocumentMoniker": "F:\\Nichebit\\VisualStudio\\Token\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",

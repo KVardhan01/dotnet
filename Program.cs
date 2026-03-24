@@ -52,13 +52,14 @@ builder.Services.AddDbContext<Token.Models.TokenContext>(options =>
 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 builder.Services.AddScoped<ManagerService>();
 var app = builder.Build();
-
+//vardhan
 // Configure the HTTP request pipeline.
 //if (app.Environment.IsDevelopment())
 //{
 //    app.UseSwagger();
 //    app.UseSwaggerUI();
 //}
+
 app.UseSwagger();
 app.UseSwaggerUI();
 
