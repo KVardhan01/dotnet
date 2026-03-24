@@ -139,3 +139,4 @@ F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\refint\Token.dll
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.pdb
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.genruntimeconfig.cache
 F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\ref\Token.dll
+F:\Nichebit\VisualStudio\Token\obj\Debug\net8.0\Token.sourcelink.json

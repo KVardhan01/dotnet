@@ -1,6 +1,22 @@
 [
   {
     "ContainingType": "Token.Controllers.TokenController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/Token/deleteemployee/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Token.Controllers.TokenController",
     "Method": "GetAllEmployees",
     "RelativePath": "api/Token/employees",
     "HttpMethod": "GET",
@@ -49,6 +65,22 @@
     "IsController": true,
     "Order": 0,
     "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Token.Controllers.TokenController",
+    "Method": "UpdateEmployees",
+    "RelativePath": "api/Token/updateemployees",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Token.DTO.UpdateEmployeeDTO",
+        "IsRequired": true
+      }
+    ],
     "ReturnTypes": []
   },
   {
